@@ -8,12 +8,25 @@ import { Zap, ShieldCheck, Truck } from "lucide-react";
 
 export default function ProductTemplatePage() {
   return (
-    <ThemeProvider>
+    <ThemeProvider 
+      defaultButtonVariant="text-stagger" 
+      defaultTextAnimation="entrance-slide" 
+      borderRadius="rounded" 
+      contentWidth="medium" 
+      sizing="medium" 
+      background="circleGradient" 
+      cardStyle="glass-elevated" 
+      primaryButtonStyle="gradient" 
+      secondaryButtonStyle="glass" 
+      headingFontWeight="normal"
+    >
       <ReactLenis root>
-        <NavbarStyleApple
-          navItems={[{ name: "Home", id: "/" }, { name: "Products", id: "/#products" }]} 
-          brandName="NUVIXO"
-        />
+        <div id="nav" data-section="nav">
+          <NavbarStyleApple
+            navItems={[{ name: "Home", id: "/" }, { name: "Products", id: "/#products" }]} 
+            brandName="NUVIXO"
+          />
+        </div>
         <main className="pt-32 pb-16 px-6 max-w-5xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12">
             <div className="aspect-square bg-slate-100 rounded-2xl overflow-hidden">
@@ -39,11 +52,13 @@ export default function ProductTemplatePage() {
             </div>
           </div>
         </main>
-        <FooterLogoReveal
-          logoText="NUVIXO"
-          leftLink={{ text: "Terms", href: "#" }}
-          rightLink={{ text: "Privacy", href: "#" }}
-        />
+        <div id="footer" data-section="footer">
+          <FooterLogoReveal
+            logoText="NUVIXO"
+            leftLink={{ text: "Terms", href: "#" }}
+            rightLink={{ text: "Privacy", href: "#" }}
+          />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );
