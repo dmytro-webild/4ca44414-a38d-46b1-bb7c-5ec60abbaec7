@@ -85,7 +85,7 @@ export default function LandingPage() {
           reverse: true
         },
         {
-          title: "Secure Payments",          description: "Safe, encrypted checkouts with support for all local payment methods.",          media: { imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg", imageAlt: "delivery van icon" },
+          title: "Secure Payments",          description: "Safe, encrypted checkouts with support for all local payment methods.",          media: { imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=1", imageAlt: "delivery van icon" },
           items: [{ icon: CreditCard, text: "Apple Pay/Card" }, { icon: Lock, text: "SSL Encrypted" }],
           reverse: false
         },
@@ -102,7 +102,7 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={true}
       products={[
-        { id: "p1", name: "Noise Cancelling Headphones", price: "AED 299", imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg" },
+        { id: "p1", name: "Noise Cancelling Headphones", price: "AED 299", imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=2" },
         { id: "p2", name: "Sleek Smartphone X", price: "AED 1,899", imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg" },
         { id: "p3", name: "Ultra Smartwatch", price: "AED 499", imageSrc: "http://img.b2bpic.net/free-photo/sporty-woman-with-smartwatch-beach_23-2147803055.jpg" },
         { id: "p4", name: "Portable Power Bank", price: "AED 129", imageSrc: "http://img.b2bpic.net/free-photo/minimalist-office-with-virtual-reality-headset_23-2148764165.jpg" },
