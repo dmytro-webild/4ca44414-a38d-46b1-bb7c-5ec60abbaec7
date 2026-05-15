@@ -144,11 +144,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", title: "Amazing Service", quote: "Received my order in Dubai in just one day. Extremely happy with the quality!", name: "Ahmed R.", role: "Dubai", imageSrc: "http://img.b2bpic.net/free-photo/businesswoman-glasses-portrait_1262-1461.jpg" },
-        { id: "2", title: "Highly Recommend", quote: "Authentic products and great prices. Will definitely order again.", name: "Sara K.", role: "Abu Dhabi", imageSrc: "http://img.b2bpic.net/free-photo/professional-woman-standing-with-coffee-busy-street-smiling-camera_1258-123421.jpg" },
-        { id: "3", title: "Trustworthy Seller", quote: "It is hard to find reliable tech sellers in the UAE. Nuvixo is definitely one of them.", name: "Khalid M.", role: "Sharjah", imageSrc: "http://img.b2bpic.net/free-photo/happy-girl-takes-selfie-with-her-phone-emotions-concept_169016-64227.jpg" },
-        { id: "4", title: "Top Notch Quality", quote: "Gadgets are exactly as described on the website. Fast delivery as promised.", name: "Layla H.", role: "Dubai", imageSrc: "http://img.b2bpic.net/free-photo/positive-young-man-holding-tablet-computer_1262-18586.jpg" },
-        { id: "5", title: "Great Experience", quote: "The team was very responsive when I had a question about shipping.", name: "Omar F.", role: "Ajman", imageSrc: "http://img.b2bpic.net/free-photo/successful-young-man-stylish-hat-relaxing-alone-cozy-cafeteria-lunch-break-looking-with-happy-expression_273609-1935.jpg" },
+        { id: "1", title: "Amazing Service", quote: "Received my order in Dubai in just one day. Extremely happy with the quality!", name: "Ahmed R.", role: "Dubai" },
+        { id: "2", title: "Highly Recommend", quote: "Authentic products and great prices. Will definitely order again.", name: "Sara K.", role: "Abu Dhabi" },
+        { id: "3", title: "Trustworthy Seller", quote: "It is hard to find reliable tech sellers in the UAE. Nuvixo is definitely one of them.", name: "Khalid M.", role: "Sharjah" },
+        { id: "4", title: "Top Notch Quality", quote: "Gadgets are exactly as described on the website. Fast delivery as promised.", name: "Layla H.", role: "Dubai" },
+        { id: "5", title: "Great Experience", quote: "The team was very responsive when I had a question about shipping.", name: "Omar F.", role: "Ajman" },
       ]}
       title="Customer Stories"
       description="Hear what our UAE customers have to say about NUVIXO."
