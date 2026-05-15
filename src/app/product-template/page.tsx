@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import { Zap, ShieldCheck, Truck, Star } from "lucide-react";
+import { Zap, ShieldCheck, Truck, Star, CheckCircle, Package, Lock } from "lucide-react";
 
 export default function ProductTemplatePage() {
   return (
@@ -29,32 +29,46 @@ export default function ProductTemplatePage() {
         </div>
         <main className="pt-32 pb-16 px-6 max-w-5xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12">
-            <div className="aspect-square bg-slate-100 rounded-2xl overflow-hidden">
+            <div className="aspect-square-aspect bg-slate-100 rounded-2xl overflow-hidden">
                <img src="http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg" alt="Product" className="w-full h-full object-cover" />
             </div>
             <div className="space-y-6">
               <div>
                 <h1 className="text-4xl font-bold mb-2">Premium Smart Gadget X</h1>
-                <div className="flex items-center gap-2 text-amber-500">
-                  <div className="flex items-center">
-                    {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}
-                  </div>
-                  <span className="text-slate-500 text-sm font-medium">(128 reviews)</span>
+                <div className="flex items-center gap-4 py-2">
+                    <div className="flex items-center gap-1 text-amber-500">
+                        {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
+                    </div>
+                    <span className="text-slate-600 font-semibold">4.9/5 • 128 verified reviews</span>
                 </div>
               </div>
-              <p className="text-xl font-semibold">AED 1,899</p>
-              <p className="text-slate-600">High-performance tech designed for your daily needs. Experience seamless connectivity and durable build quality.</p>
-              <button className="px-8 py-3 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition-colors">Purchase Now</button>
+              <p className="text-3xl font-bold">AED 1,899</p>
+              <div className="space-y-4 text-slate-700 bg-slate-50 p-6 rounded-xl">
+                <div className="flex items-center gap-3">
+                    <ShieldCheck className="text-blue-600" /> 
+                    <span><strong>UAE Licensed Seller</strong> - 100% genuine products guaranteed.</span>
+                </div>
+                <div className="flex items-center gap-3">
+                    <Truck className="text-blue-600" /> 
+                    <span><strong>Fast Local Delivery</strong> - Free shipping across all Emirates.</span>
+                </div>
+                <div className="flex items-center gap-3">
+                    <Lock className="text-blue-600" /> 
+                    <span><strong>Secure Payment</strong> - Encrypted checkout with local payment options.</span>
+                </div>
+              </div>
+              <button className="w-full md:w-auto px-10 py-4 bg-blue-600 text-white rounded-full font-bold text-lg hover:bg-blue-700 transition-all">Add to Cart</button>
             </div>
           </div>
 
           <div className="mt-24 space-y-12">
-            <h2 className="text-3xl font-semibold">Features</h2>
+            <h2 className="text-3xl font-semibold text-center">Why Trust Our Gear?</h2>
             <div className="grid md:grid-cols-3 gap-8">
-              {[ { icon: Zap, title: "Fast Performance" }, { icon: ShieldCheck, title: "Certified Quality" }, { icon: Truck, title: "Free UAE Delivery" } ].map((feat, i) => (
-                <div key={i} className="p-6 border rounded-2xl">
-                    <feat.icon className="w-8 h-8 mb-4" />
-                    <h3 className="font-semibold">{feat.title}</h3>
+              {[ { icon: Zap, title: "Top Tier Specs" }, { icon: Package, title: "Ready to Ship" }, { icon: CheckCircle, title: "Quality Assured" } ].map((feat, i) => (
+                <div key={i} className="p-8 border rounded-3xl flex flex-col items-center text-center hover:shadow-lg transition-shadow">
+                    <feat.icon className="w-12 h-12 mb-6 text-blue-600" />
+                    <h3 className="font-bold text-lg">{feat.title}</h3>
+                    <p className="text-slate-500 mt-2">Engineered for longevity and peak daily performance in the UAE climate.</p>
                 </div>
               ))}
             </div>
