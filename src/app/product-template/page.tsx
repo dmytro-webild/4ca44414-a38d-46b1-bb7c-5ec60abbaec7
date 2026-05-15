@@ -35,11 +35,15 @@ export default function ProductTemplatePage() {
             <div className="space-y-6">
               <div>
                 <h1 className="text-4xl font-bold mb-2">Premium Smart Gadget X</h1>
-                <div className="flex items-center gap-2 py-2">
+                <div className="flex flex-col sm:flex-row sm:items-center gap-2 py-4">
                     <div className="flex items-center text-amber-500">
-                        {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
+                        <Star className="w-5 h-5 fill-current" />
+                        <Star className="w-5 h-5 fill-current" />
+                        <Star className="w-5 h-5 fill-current" />
+                        <Star className="w-5 h-5 fill-current" />
+                        <Star className="w-5 h-5 fill-current" />
                     </div>
-                    <span className="text-slate-600 font-semibold">4.9/5 • 128 verified reviews</span>
+                    <span className="text-slate-600 font-medium text-sm sm:text-base">4.9/5 rating • 128 verified reviews</span>
                 </div>
               </div>
               <p className="text-3xl font-bold">AED 1,899</p>
