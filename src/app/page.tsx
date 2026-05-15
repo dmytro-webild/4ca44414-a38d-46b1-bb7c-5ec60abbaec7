@@ -36,7 +36,6 @@ export default function LandingPage() {
         { name: "Products", id: "products" },
         { name: "Support", id: "faq" },
         { name: "Contact", id: "contact" },
-        { name: "Product Template", id: "/product-template" }
       ]}
       brandName="NUVIXO"
     />
@@ -61,13 +60,7 @@ export default function LandingPage() {
         { type: "text-icon", text: "UAE Wide Coverage", icon: MapPin },
       ]}
       marqueeClassName="flex items-center gap-4"
-    >
-      <div className="flex text-amber-500 gap-0.5 mt-2 mb-4">
-        {[...Array(5)].map((_, i) => (
-          <Star key={i} className="w-5 h-5 fill-current" />
-        ))}
-      </div>
-    </HeroSplit>
+    />
   </div>
 
   <div id="features" data-section="features">
