@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/office-desktop-with-laptop_23-2148179101.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/office-desktop-with-laptop_23-2148179101.jpg?_wi=1"
       imageAlt="minimalist desk setup"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -145,7 +145,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/office-desktop-with-laptop_23-2148179101.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/office-desktop-with-laptop_23-2148179101.jpg?_wi=2",
           imageAlt: "delivery van icon",
         },
         {
@@ -172,7 +172,7 @@ export default function LandingPage() {
           title: "Secure Payments",
           description: "Safe, encrypted checkouts with support for all local payment methods.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=1",
           },
           items: [
             {
@@ -185,7 +185,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg?_wi=1",
           imageAlt: "delivery van icon",
         },
       ]}
@@ -205,13 +205,13 @@ export default function LandingPage() {
           id: "p1",
           name: "Noise Cancelling Headphones",
           price: "AED 299",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=2",
         },
         {
           id: "p2",
           name: "Sleek Smartphone X",
           price: "AED 1,899",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg?_wi=2",
         },
         {
           id: "p3",
