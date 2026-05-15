@@ -36,6 +36,7 @@ export default function LandingPage() {
         { name: "Products", id: "products" },
         { name: "Support", id: "faq" },
         { name: "Contact", id: "contact" },
+        { name: "Product Template", id: "/product-template" }
       ]}
       brandName="NUVIXO"
     />
