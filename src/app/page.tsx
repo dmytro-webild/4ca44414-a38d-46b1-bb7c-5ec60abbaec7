@@ -59,7 +59,7 @@ export default function LandingPage() {
       ]}
       avatarText="Trusted by 10,000+ happy customers"
       marqueeItems={[
-        { type: "text-icon", text: "24h Express Delivery", icon: Truck },
+        { type: "text-icon", text: "Fast Delivery", icon: Truck },
         { type: "text-icon", text: "100% Authentic Products", icon: ShieldCheck },
         { type: "text-icon", text: "Secure Checkout", icon: Lock },
         { type: "text-icon", text: "Customer Support", icon: Headphones },
@@ -75,8 +75,8 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Fast UAE Delivery",          description: "Get your gadgets delivered across all Emirates in record time.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/elementos-del-comercio-electronico_1085-849.jpg", imageAlt: "delivery van icon" },
-          items: [{ icon: Zap, text: "Next day dispatch" }, { icon: Truck, text: "Reliable courier" }],
+          title: "Fast UAE Delivery",          description: "Get your gadgets delivered across all Emirates quickly.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/elementos-del-comercio-electronico_1085-849.jpg", imageAlt: "delivery van icon" },
+          items: [{ icon: Zap, text: "Prompt dispatch" }, { icon: Truck, text: "Reliable courier" }],
           reverse: false
         },
         {
@@ -132,7 +132,7 @@ export default function LandingPage() {
       tag="Milestones"
       metrics={[
         { id: "m1", value: "10,000+", description: "Happy UAE Customers" },
-        { id: "m2", value: "24h", description: "Average Dispatch Time" },
+        { id: "m2", value: "Fast", description: "Dispatch Speed" },
         { id: "m3", value: "100%", description: "Verified Products" },
       ]}
       metricsAnimation="slide-up"
@@ -144,10 +144,10 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", title: "Amazing Service", quote: "Received my order in Dubai in just one day. Extremely happy with the quality!", name: "Ahmed R.", role: "Dubai" },
+        { id: "1", title: "Amazing Service", quote: "Received my order quickly. Extremely happy with the quality!", name: "Ahmed R.", role: "Dubai" },
         { id: "2", title: "Highly Recommend", quote: "Authentic products and great prices. Will definitely order again.", name: "Sara K.", role: "Abu Dhabi" },
         { id: "3", title: "Trustworthy Seller", quote: "It is hard to find reliable tech sellers in the UAE. Nuvixo is definitely one of them.", name: "Khalid M.", role: "Sharjah" },
-        { id: "4", title: "Top Notch Quality", quote: "Gadgets are exactly as described on the website. Fast delivery as promised.", name: "Layla H.", role: "Dubai" },
+        { id: "4", title: "Top Notch Quality", quote: "Gadgets are exactly as described on the website. Fast delivery received.", name: "Layla H.", role: "Dubai" },
         { id: "5", title: "Great Experience", quote: "The team was very responsive when I had a question about shipping.", name: "Omar F.", role: "Ajman" },
       ]}
       title="Customer Stories"
@@ -161,7 +161,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         { id: "f1", title: "Where do you ship?", content: "We ship to all seven Emirates in the UAE." },
-        { id: "f2", title: "How long does delivery take?", content: "Orders are typically dispatched within 24 hours." },
+        { id: "f2", title: "How fast is delivery?", content: "We aim for fast delivery on all orders." },
         { id: "f3", title: "Is NUVIXO licensed?", content: "Yes, NUVIXO is a fully licensed UAE business." },
         { id: "f4", title: "Can I return items?", content: "We have a hassle-free return policy within 14 days." },
       ]}
