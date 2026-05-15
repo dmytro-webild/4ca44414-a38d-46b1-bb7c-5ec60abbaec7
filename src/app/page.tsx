@@ -103,12 +103,12 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={true}
       products={[
-        { id: "p1", name: "Noise Cancelling Headphones", price: "AED 299", imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=2" },
-        { id: "p2", name: "Sleek Smartphone X", price: "AED 1,899", imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg" },
-        { id: "p3", name: "Ultra Smartwatch", price: "AED 499", imageSrc: "http://img.b2bpic.net/free-photo/sporty-woman-with-smartwatch-beach_23-2147803055.jpg" },
-        { id: "p4", name: "Portable Power Bank", price: "AED 129", imageSrc: "http://img.b2bpic.net/free-photo/minimalist-office-with-virtual-reality-headset_23-2148764165.jpg" },
-        { id: "p5", name: "Wireless Ergonomic Mouse", price: "AED 89", imageSrc: "http://img.b2bpic.net/free-photo/desk-gadgets_181624-23300.jpg" },
-        { id: "p6", name: "Fast Charger Adapter", price: "AED 59", imageSrc: "http://img.b2bpic.net/free-photo/wireless-headphones_93675-128034.jpg" },
+        { id: "p1", name: "Noise Cancelling Headphones", price: "AED 299", imageSrc: "http://img.b2bpic.net/free-photo/still-life-robotic-vacuum_23-2151108309.jpg?_wi=2", priceButtonProps: { text: "Add to Cart" } },
+        { id: "p2", name: "Sleek Smartphone X", price: "AED 1,899", imageSrc: "http://img.b2bpic.net/free-photo/modern-silver-smartphone-levitating-with-blank-screen-isolated-white-background_187299-46255.jpg", priceButtonProps: { text: "Add to Cart" } },
+        { id: "p3", name: "Ultra Smartwatch", price: "AED 499", imageSrc: "http://img.b2bpic.net/free-photo/sporty-woman-with-smartwatch-beach_23-2147803055.jpg", priceButtonProps: { text: "Add to Cart" } },
+        { id: "p4", name: "Portable Power Bank", price: "AED 129", imageSrc: "http://img.b2bpic.net/free-photo/minimalist-office-with-virtual-reality-headset_23-2148764165.jpg", priceButtonProps: { text: "Add to Cart" } },
+        { id: "p5", name: "Wireless Ergonomic Mouse", price: "AED 89", imageSrc: "http://img.b2bpic.net/free-photo/desk-gadgets_181624-23300.jpg", priceButtonProps: { text: "Add to Cart" } },
+        { id: "p6", name: "Fast Charger Adapter", price: "AED 59", imageSrc: "http://img.b2bpic.net/free-photo/wireless-headphones_93675-128034.jpg", priceButtonProps: { text: "Add to Cart" } },
       ]}
       title="Trending Now"
       description="Discover our most popular gadgets of the month."
