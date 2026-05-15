@@ -12,7 +12,7 @@ import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleAp
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
-import { Award, CreditCard, Headphones, Lock, MapPin, ShieldCheck, Truck, Zap } from "lucide-react";
+import { Award, CreditCard, Headphones, Lock, MapPin, ShieldCheck, Star, Truck, Zap } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -51,14 +51,8 @@ export default function LandingPage() {
       imageSrc="http://img.b2bpic.net/free-photo/office-desktop-with-laptop_23-2148179101.jpg"
       imageAlt="minimalist desk setup"
       mediaAnimation="blur-reveal"
-      avatars={[
-        { src: "http://img.b2bpic.net/free-photo/portrait-smiling-waitress_107420-12307.jpg", alt: "Customer 1" },
-        { src: "http://img.b2bpic.net/free-photo/middle-aged-hispanic-business-person_23-2151098592.jpg", alt: "Customer 2" },
-        { src: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-67131.jpg", alt: "Customer 3" },
-        { src: "http://img.b2bpic.net/free-photo/close-up-positive-businesswoman_1098-3531.jpg", alt: "Customer 4" },
-        { src: "http://img.b2bpic.net/free-photo/smiling-young-professional-businesswoman-looking-upper-left-corner-with-hopeful-face-expression-standing-white_176420-41313.jpg", alt: "Customer 5" },
-      ]}
-      avatarText="Trusted by 10,000+ happy customers"
+      avatarGroupClassName="flex items-center gap-2"
+      avatarText="Trusted by 1,000+ happy customers"
       marqueeItems={[
         { type: "text-icon", text: "Fast Delivery", icon: Truck },
         { type: "text-icon", text: "100% Authentic Products", icon: ShieldCheck },
@@ -66,7 +60,14 @@ export default function LandingPage() {
         { type: "text-icon", text: "Customer Support", icon: Headphones },
         { type: "text-icon", text: "UAE Wide Coverage", icon: MapPin },
       ]}
-    />
+      marqueeClassName="flex items-center gap-4"
+    >
+      <div className="flex text-amber-500 gap-0.5 mt-2 mb-4">
+        {[...Array(5)].map((_, i) => (
+          <Star key={i} className="w-5 h-5 fill-current" />
+        ))}
+      </div>
+    </HeroSplit>
   </div>
 
   <div id="features" data-section="features">
@@ -132,7 +133,7 @@ export default function LandingPage() {
       title="Our Impact"
       tag="Milestones"
       metrics={[
-        { id: "m1", value: "10,000+", description: "Happy UAE Customers" },
+        { id: "m1", value: "1,000+", description: "Happy UAE Customers" },
         { id: "m2", value: "Fast", description: "Dispatch Speed" },
         { id: "m3", value: "100%", description: "Verified Products" },
       ]}
